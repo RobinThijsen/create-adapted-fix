@@ -1,0 +1,26 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "create_adapted_registry_fix"
+version = "1.0.0"
+displayName = "Create Adapted Registry Fix"
+description = "Temporary, unofficial fix for Create: Adapted: crashes with enchanted items in Frogports, chain conveyors, brass tunnels and Schematicannons."
+
+[[mixins]]
+config = "create_adapted_registry_fix.mixins.json"
+
+[[dependencies.create_adapted_registry_fix]]
+modId = "create"
+type = "required"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.create_adapted_registry_fix]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.3,26.4)"
+ordering = "NONE"
+side = "BOTH"

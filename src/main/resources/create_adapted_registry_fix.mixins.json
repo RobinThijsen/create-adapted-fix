@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "fr.patch.createadapted.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BrassTunnelBlockEntityMixin",
+    "ChainConveyorPackageMixin",
+    "FrogportBlockEntityMixin",
+    "LaunchedItemMixin",
+    "SchematicannonBlockEntityMixin"
+  ],
+  "injectors": { "defaultRequire": 0 }
+}
