@@ -10,5 +10,11 @@
     "LaunchedItemMixin",
     "SchematicannonBlockEntityMixin"
   ],
-  "injectors": { "defaultRequire": 0 }
+  "client": [
+    "BlockModelGuardMixin",
+    "ItemVaultCTBehaviourMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
 }

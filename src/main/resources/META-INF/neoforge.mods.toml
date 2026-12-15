@@ -4,9 +4,9 @@ license = "MIT"
 
 [[mods]]
 modId = "create_adapted_registry_fix"
-version = "1.0.0"
+version = "1.1.0"
 displayName = "Create Adapted Registry Fix"
-description = "Temporary, unofficial fix for Create: Adapted: crashes with enchanted items in Frogports, chain conveyors, brass tunnels and Schematicannons."
+description = "Temporary, unofficial fixes for Create: Adapted: server crashes with enchanted items, and client crashes while rendering Create blocks."
 
 [[mixins]]
 config = "create_adapted_registry_fix.mixins.json"
